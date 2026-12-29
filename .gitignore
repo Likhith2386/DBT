@@ -19,3 +19,5 @@ profiles.yml
 
 # VS Code
 .vscode/
+project/
+logs/
