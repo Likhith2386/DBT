@@ -1,0 +1,21 @@
+# Python virtual environment
+project/
+.venv/
+venv/
+
+# dbt generated files
+**/target/
+**/logs/
+**/dbt_packages/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+profiles.yml
+**/profiles.yml
+
+# VS Code
+.vscode/
