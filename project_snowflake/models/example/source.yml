@@ -1,0 +1,12 @@
+
+version: 2
+
+sources:
+  - name: employee_source
+    database: NARNI
+    schema: INFORMATION_SCHEMA
+    description: "Employee source data"
+
+    tables:
+      - name: employee
+        description: "Raw employee records"
