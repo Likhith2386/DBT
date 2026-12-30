@@ -1,0 +1,12 @@
+models:
+  - name: reference
+    description: "it is refreing another dbt model"
+    columns:
+      - name: EMPLOYEE_ID
+        description: "The primary key for this table"
+        data_tests:
+          - unique
+          - not_null
+
+    
+ 
