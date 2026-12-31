@@ -3,10 +3,24 @@ version: 2
 
 sources:
   - name: employee_source
-    database: NARNI
-    schema: INFORMATION_SCHEMA
+    database: LIKHITH
+    schema: NARNI
     description: "Employee source data"
 
     tables:
       - name: employee
         description: "Raw employee records"
+
+      - name: EMPLOYEE_Freshness
+        description: "Employee table for freshness testing"
+
+        loaded_at_field: LAST_UPDATED
+
+        freshness:
+          warn_after:
+            count: 24
+            period: hour
+
+          error_after:
+            count: 48
+            period: hour
